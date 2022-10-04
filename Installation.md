@@ -1,6 +1,3 @@
-
-## Installation
-
 #### Base AIO Download
 ```bash
 Nothing Needed To Run The Base Installation
