@@ -1,4 +1,3 @@
-![Logo](https://aio-backup-ww1aiopga.oliverboucher.repl.co/AIO%20FQA1.png)
 #### AIO Wont Open
 If The File Is Icon Is Blank You Need To Install Python
 
