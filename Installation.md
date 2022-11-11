@@ -6,11 +6,11 @@
 
 [`AIO In Launcher`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation#aio-launcher)
 
-[`Regulator AIO`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation/Installation#regular-aio)
+[`Regulator AIO`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation#regular-aio)
 
-[`AIO In Other Coding Languages`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation/Installation#aio-in-other-coding-languages)
+[`AIO In Other Coding Languages`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation#aio-in-other-coding-languages)
 
-[`AIO In Other Languages`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation/Installation#aio-in-other-languages)
+[`AIO In Other Languages`](https://github.com/AIO-Software-tech/The-All-In-One-Project/wiki/Installation#aio-in-other-languages)
 ## AIO Launcher
 download the setup exe [`setup.exe`](https://aio-backup-ww1aiopga.t0dcng.repl.co/AIO%20Launcher.html)
 
