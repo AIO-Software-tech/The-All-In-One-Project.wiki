@@ -1,6 +1,6 @@
 # How To Install Every AIO Product
 
-### lost of this software my be in beta please report any issuse you find [here](https://github.com/AIO-Software-tech/The-All-In-One-Project/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+### lost of this software my be in beta please report any issuse you find [here](https://github.com/AIO-Software-tech/The-All-In-One-Project/issues/new/choose)
 
 ### All software here was developed by [`AIO Software`](https://github.com/AIO-Software-tech/)
 
