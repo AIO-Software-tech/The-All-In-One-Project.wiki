@@ -2,7 +2,7 @@ For support, email support@aiop.ga.
 
 ## Defualt Login:
 - Username: Guest
-- Password: Guest
+- Password: 123
 
 ## How To Install:
 #### Check out the installation page on the wiki
